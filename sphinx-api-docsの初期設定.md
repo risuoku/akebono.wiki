@@ -3,5 +3,5 @@
 ```
 cd _docsorigin
 mkdir _sphinxapidocs
-sphinx-apidoc 
+sphinx-apidoc -a -F -o _sphinxapidocs ../akebono 
 ```
